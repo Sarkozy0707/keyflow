@@ -1,33 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">Keyflow</title>
-  <desc id="desc">Touch typing and English practice. Guided lessons, falling words and free typing. JavaScript and browser APIs.</desc>
+  <desc id="desc">Слепая печать и английский. WEB / RU + EN.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b17"/><stop offset="1" stop-color="#0a100d"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d9f596" stroke-opacity=".05"/></pattern>
+    <pattern id="grain" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".65" fill="#e8e5df" opacity=".1"/><circle cx="10" cy="9" r=".45" fill="#e8e5df" opacity=".07"/></pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V5" stroke="#e8e5df" stroke-opacity=".2"/></pattern>
   </defs>
-  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
-  <rect x=".5" y=".5" width="1199" height="359" rx="17.5" fill="none" stroke="#d9f596" stroke-opacity=".22"/>
-  <path d="M0 72V18Q0 0 18 0H150" fill="none" stroke="#d9f596" stroke-width="3"/>
-  <g font-family="Segoe UI,Arial,sans-serif">
-    <text x="52" y="56" fill="#a4b898" font-size="15" font-weight="600" letter-spacing="3">WEB / LEARNING BY DOING</text>
-    <text x="48" y="153" fill="#f3f6ed" font-size="88" font-weight="700" letter-spacing="-4">Keyflow<tspan fill="#d9f596">.</tspan></text>
-    <text x="52" y="203" fill="#d0dac4" font-size="27">Two skills. One flow.</text>
-    <text x="52" y="241" fill="#a6b59b" font-size="20">Touch typing × English practice</text>
-    <path d="M52 274H584" stroke="#3b4831"/>
-    <text x="52" y="312" fill="#d9f596" font-size="16" font-family="Consolas,monospace">JAVASCRIPT  /  CSS  /  BROWSER APIS</text>
-  </g>
-  <g transform="translate(756 88)" font-family="Consolas,monospace" text-anchor="middle" font-size="25">
-    <g fill="#17291f" stroke="#526a43"><rect width="68" height="66" rx="12"/><rect x="80" width="68" height="66" rx="12"/><rect x="160" width="68" height="66" rx="12"/><rect x="240" width="68" height="66" rx="12"/></g>
-    <g fill="#b9c9ae"><text x="34" y="43">Q</text><text x="114" y="43">W</text><text x="194" y="43">E</text><text x="274" y="43">R</text></g>
-    <g fill="#17291f" stroke="#526a43"><rect x="17" y="78" width="68" height="66" rx="12"/><rect x="97" y="78" width="68" height="66" rx="12"/><rect x="177" y="78" width="68" height="66" rx="12"/></g>
-    <rect x="257" y="78" width="68" height="66" rx="12" fill="#d9f596"/>
-    <g fill="#b9c9ae"><text x="51" y="121">A</text><text x="131" y="121">S</text><text x="211" y="121">D</text></g>
-    <text x="291" y="121" fill="#173824" font-weight="700">F</text>
-    <path d="M279 131H303" stroke="#416334" stroke-width="2"/>
-    <rect x="56" y="158" width="228" height="42" rx="10" fill="#17291f" stroke="#526a43"/>
-    <path d="M121 179H219" stroke="#91a581" stroke-width="2" stroke-linecap="round"/>
-  </g>
-  <rect x="1067" y="29" width="98" height="31" rx="15.5" fill="#d9f596" fill-opacity=".1"/>
-  <text x="1116" y="50" fill="#d9f596" text-anchor="middle" font-family="Consolas,monospace" font-size="13" letter-spacing="1">RU / EN</text>
+  <rect width="1200" height="360" rx="12" fill="#090d0f"/>
+  <rect width="1200" height="360" rx="12" fill="url(#grain)"/>
+  <rect x=".5" y=".5" width="1199" height="359" rx="11.5" fill="none" stroke="#e8e5df" stroke-opacity=".2"/>
+  <path d="M770 0H1200V65L1185 60L1170 70L1153 64L1134 75L1110 67L1091 76L1071 69L1048 78L1024 72L1006 82L982 75L960 82L939 74L915 85L890 78L869 85L850 77L825 86L804 77L785 82Z" fill="url(#hatch)"/>
+  <rect x="52" y="35" width="7" height="18" fill="#d92532"/>
+  <text x="73" y="49" fill="#b2b1ad" font-family="Consolas,monospace" font-size="15" letter-spacing="3">02 / WEB / RU + EN</text>
+  <text x="48" y="157" fill="#e8e5df" font-family="Georgia,Times New Roman,serif" font-size="96" font-style="italic" letter-spacing="-4">Keyflow</text>
+  <path d="M53 179H269L292 175H425" stroke="#d92532" stroke-width="3"/>
+  <text x="52" y="227" fill="#e8e5df" font-family="Segoe UI,Arial,sans-serif" font-size="27">Два навыка. Один ритм.</text>
+  <text x="52" y="264" fill="#aaa9a5" font-family="Segoe UI,Arial,sans-serif" font-size="21">Слепая печать и английский</text>
+  <path d="M52 291H665" stroke="#e8e5df" stroke-opacity=".18"/>
+  <text x="52" y="325" fill="#b7b6b2" font-family="Consolas,monospace" font-size="15" letter-spacing="1">JAVASCRIPT  /  CSS  /  BROWSER APIS</text>
+  <g transform="translate(786 87)" font-family="Georgia,serif" font-size="25" text-anchor="middle">
+  <g fill="#101315" stroke="#e8e5df" stroke-opacity=".36"><rect width="66" height="65" rx="8"/><rect x="77" width="66" height="65" rx="8"/><rect x="154" width="66" height="65" rx="8"/><rect x="231" width="66" height="65" rx="8"/>
+  <rect x="17" y="77" width="66" height="65" rx="8"/><rect x="94" y="77" width="66" height="65" rx="8"/><rect x="171" y="77" width="66" height="65" rx="8"/></g>
+  <rect x="248" y="77" width="66" height="65" rx="8" fill="#d92532"/>
+  <g fill="#e8e5df"><text x="33" y="42">Q</text><text x="110" y="42">W</text><text x="187" y="42">E</text><text x="264" y="42">R</text>
+  <text x="50" y="119">A</text><text x="127" y="119">S</text><text x="204" y="119">D</text><text x="281" y="119">F</text></g>
+  <path d="M269 129H293" stroke="#e8e5df"/>
+  <rect x="54" y="155" width="225" height="40" rx="7" fill="#101315" stroke="#e8e5df" stroke-opacity=".36"/>
+  <path d="M127 176H206" stroke="#e8e5df" stroke-opacity=".6"/>
+</g>
+  <path d="M1167 295L1147 336M1180 295L1160 336" stroke="#d92532" stroke-width="5"/>
 </svg>
